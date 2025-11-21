@@ -1,0 +1,70 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.app-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+
+.qr-code-img{
+  
+  
+  padding: 5px;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.input-label{
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+  color: rgb(110, 53, 126);
+}
+input[type="text"]{
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+
+  margin-bottom: 20px;
+
+}
+button{
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition:background-color 0.3s ease;
+}
+
+.generate-button{
+    background-color: rgb(97, 25, 145);
+}
+.generate-button:hover{
+  background-color: #226430;
+}
+.generate-button:disabled{
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+.download-button:hover{ 
+  background-color: #1c7430;
+ 
+}
+.download-button{
+  background-color: rgb(186, 24, 184);
+  margin-left: 10px;
+}
